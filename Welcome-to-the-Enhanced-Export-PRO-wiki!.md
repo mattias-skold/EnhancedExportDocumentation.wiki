@@ -1,6 +1,5 @@
-
 This is an attempt to create a living documentation for the Enhanced Export PRO version. 
-Everyone is 
+
 
 # Getting started
 
@@ -9,7 +8,7 @@ As a first step – you need to select what data you want to include in your exp
 
 ## 2 Creating your first export 
 Next step is simple – once you selected a work item query or test suite, just click on the Export tab
- 
+ ![](foo)
 And you will get something like this. 
  
 
