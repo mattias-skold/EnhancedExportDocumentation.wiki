@@ -13,7 +13,7 @@ And you will get something like this.
  
 
 ## 3 Adding/removing related data 
-With Options, you can add or remove related data to your export. 
+With [Options](WorkItemOptions), you can add or remove related data to your export. 
 
 
 ## 4 Add visual effects 
