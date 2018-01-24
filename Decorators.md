@@ -5,9 +5,11 @@ the selected html elements.
 
 An example:
 The Work item link decorator turns 
+
 `<div class="System.Title">1</div> `
 
 Into 
+
 `<div class="System.Title"><a href="[yourProjectUrl]/_workitems?_a=edit&id=1">1</a></div> `
 
 ## How does Decorators work 
