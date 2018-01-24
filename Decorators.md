@@ -1,4 +1,3 @@
-# Decorators 
 Decorators brings a way to modify the generated document post generation. 
 Decorators looks for specific html elements with specified attributes and either sets the style or modify the content of 
 the selected html elements.
