@@ -17,6 +17,6 @@ With Options, you can add or remove related data to your export.
 
 
 ## 4 Add visual effects 
-With Decorators – you can add visual elements and effects to the export. 
+With [Decorators](Decorators) – you can add visual elements and effects to the export. 
 
 
