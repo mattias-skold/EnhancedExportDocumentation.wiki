@@ -19,4 +19,5 @@ With [Options](WorkItemOptions), you can add or remove related data to your expo
 ## 4 Add visual effects 
 With [Decorators](Decorators) – you can add visual elements and effects to the export. 
 
-
+## 5 Create your custom word template
+Enhanced Export PRO lets you export your data into word documents according to your standards. Just createa a [custom word template](CustomWordTemplate). 
