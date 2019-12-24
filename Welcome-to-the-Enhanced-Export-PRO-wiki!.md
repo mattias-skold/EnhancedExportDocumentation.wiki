@@ -21,3 +21,7 @@ With [Decorators](Decorators) – you can add visual elements and effects to the
 
 ## 5 Create your custom word template
 Enhanced Export PRO lets you export your data into word documents according to your standards. Just createa a [custom word template](CustomWordTemplate). 
+
+## 6 Create your own custom template 
+With the Template Editor you can create your own custom templates using templating languages as XSLT and Handlebars. 
+Learn how to use the template editor to [create your custom templates](CreateCustomTemplate).
