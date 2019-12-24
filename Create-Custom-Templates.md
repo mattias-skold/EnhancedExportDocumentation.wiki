@@ -15,6 +15,15 @@ The general process is:
 
 ## How to use the template editor
 
+### General options 
+Name:     The display name of the template
+Id:       The id of the template (you can [override templates](Override template) by setting the same id)
+Scope:    The scope controls visibility for the template (Collection or Project)
+Language: Defines what templating language is used for this template. 
+Output:   Defines what the output should be treated as (HTML or Markdown)
+
+
+
 
 
 
