@@ -30,6 +30,7 @@ Output:   Defines what the output should be treated as (HTML or Markdown)
 
 
 ### Tabs 
+![](Template-editor-tabs.png)
 Properties: 
 * Default values for data fetching options 
 * Custom options used by the template 
