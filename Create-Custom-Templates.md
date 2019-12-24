@@ -8,7 +8,11 @@ To learn more on the different languages:
 * [Handlebars](https://handlebarsjs.com/guide/) 
 
 ## How it works
-The general process is that 
-1. Enhanced Export PRO fetches the data and returns a data set
-2. The template is applied to the input data and generates the export output
+The general process is:
+1. Enhanced Exports collects the data options (provided by the selected template or changed by the user)
+2. Enhanced Export PRO fetch the data (based on passed options) and returns a data set
+3. The template is applied to the input data and generates the export output
+
+## How to use the template editor
+
 
