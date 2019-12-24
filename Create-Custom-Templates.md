@@ -16,11 +16,34 @@ The general process is:
 ## How to use the template editor
 
 ### General options 
+
 Name:     The display name of the template
+
 Id:       The id of the template (you can [override templates](Override template) by setting the same id)
+
 Scope:    The scope controls visibility for the template (Collection or Project)
+
 Language: Defines what templating language is used for this template. 
+
 Output:   Defines what the output should be treated as (HTML or Markdown)
+
+
+
+### Tabs 
+Properties: 
+* Default values for data fetching options 
+* Custom options used by the template 
+* Default Decorators for the template
+
+Template:   The template used to transforming the data 
+
+
+Data:   Sample data from the latest export done 
+
+Preview: Shows a preview of the template in the tamplates tab applied to the data in the data tab
+
+
+History: Short history for changes of the template.
 
 
 
