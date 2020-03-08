@@ -13,7 +13,14 @@ For your day to day operations you have the *export tab* right in your workflow,
 
 The export tab has consist of the report area and the toolbar. 
 
-
+<table>
+<tr>
+<td>
+</td>
+<td>
+</td>
+</tr>
+</table>
 
 Template selector  
 Data options 
