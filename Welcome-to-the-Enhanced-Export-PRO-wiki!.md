@@ -13,7 +13,7 @@ For your day to day operations you have the *export tab* right in your workflow,
 
 The export tab has consist of the report area and the toolbar. 
 
-<table>
+<table border=0>
 <tr>
 <td>
 </td>
